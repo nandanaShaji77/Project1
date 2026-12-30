@@ -1,0 +1,14 @@
+name: Failure Handling
+
+on: [push]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Primary Step
+        run: echo "Executing primary step" && exit 1
+
+      - name: Recovery Step
+        if: failure()
+        run: echo "Handling failure"
