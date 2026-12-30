@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Primary Step
-        run: echo "Executing primary step" && exit 1
+        run: echo "Executing primary step"
 
       - name: Recovery Step
         if: failure()
